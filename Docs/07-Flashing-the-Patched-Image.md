@@ -17,7 +17,7 @@ Realme locked down MTKClient-accessible interfaces in later firmware builds:
 |-----------------|----------------------|------------------|
 | Android 13      | Not exposed  | Available        |
 | Android 14 (<1200 build) | Not exposed | Available     |
-| Android 14 (≥1200 build) | Not exposed | Patched         |
+| Android 14 (>1200 build) | Not exposed | Patched         |
 | Android 15      | Not exposed          | Patched          |
 
 If the device is running Android 14 (build ≥1800) or Android 15, the
