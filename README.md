@@ -157,6 +157,6 @@ hardware revision, or build variant.
 
 ## Author
 
-**0xNeo77** — [github.com/AnonNeo77](https://github.com/AnonNeo77)
+**Against-All-Odds-07** — [https://github.com/Against-All-Odds-07](https://github.com/Against-All-Odds-07)
 
 Security researcher. Offensive security, firmware analysis, Android internals.
