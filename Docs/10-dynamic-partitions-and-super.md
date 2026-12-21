@@ -306,6 +306,5 @@ analysis on the RMX3710.
 
 ## Next
 
-`11-recovery-and-restore.md` — Recovery options available on the Realme C55,
-how to restore a bricked or bootlooping device, and full partition backup
-strategy using MTKClient.
+[11 - OTA Updates After Root](11-ota-updates-after-root.md) covers how
+updates affect Magisk and how to check which build and slot are running.

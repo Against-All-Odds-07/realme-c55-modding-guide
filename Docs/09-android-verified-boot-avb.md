@@ -133,16 +133,15 @@ vbmeta descriptor.
 
 ## AVB and OTA Updates
 
-With an unlocked bootloader:
+[Verified Boot](https://source.android.com/docs/security/features/verifiedboot)
+checks the boot chain. The updater separately verifies the update package
+and, for incremental updates, the source data it needs. A modified boot
+image can cause an incremental update to fail.
 
-- OTA updates may be blocked or fail signature verification at the installer
-  level
-- If an OTA installs successfully, it will overwrite the patched `boot.img`
-  with a stock signed image
-- After any OTA, the boot image must be repatched and reflashed to restore root
-
-This is expected behavior. Always back up the stock `boot.img` from the new
-firmware before repatching.
+On A/B devices, an update can boot a stock image from the other slot
+while the old patched image remains in place. See
+[11 - OTA Updates After Root](11-ota-updates-after-root.md) for build,
+slot, and root checks before repatching.
 
 ---
 
@@ -177,7 +176,7 @@ detect a hash mismatch and force a reboot into recovery.
   while unlocked
 - Magisk survives AVB on an unlocked device because ORANGE state permits
   booting unverified images with a warning
-- OTA updates overwrite the patched boot image — repatch after every update
+- After an OTA, check the running build, slot, and root status before repatching
 - `dm-verity` is disabled on unlock; system and vendor partitions are not
   actively verified at runtime
 
