@@ -4,7 +4,7 @@
 
 The Realme C55 firmware package contains every component required to boot the device, including bootloaders, Android partition images, modem firmware, and configuration files.
 
-Unlike Google Pixel devices, the Realme C55 is based on the **MediaTek MT6768 (Helio G88)** platform and distributes its firmware as an **OFP package**. Once extracted, the firmware contains a MediaTek scatter file together with all partition images required for flashing.
+Unlike Google Pixel devices, the Realme C55 is based on the **MediaTek MT6768 (Helio G88)** platform and distributes its firmware as an **Zip file**. Once extracted, the firmware contains a MediaTek scatter file together with all partition images required for flashing.
 
 The scatter file identifies the platform as **MT6768**, project **k69v1_64_k419**, and specifies that the device uses **eMMC** storage.
 
