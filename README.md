@@ -1,18 +1,23 @@
 # Realme C55 (RMX3710) — Root & Firmware Analysis Guide
 
-Documentation for rooting, bootloader analysis, and firmware research on the
-Realme C55 (RMX3710). Covers the full process from stock firmware to rooted
-device, including the MediaTek-specific toolchain required, AVB internals,
-dynamic partition structure, and first-hand recovery from a hard brick.
+I rooted my Realme C55 with Magisk to get a closer look at its firmware.
+Later, when a custom ROM left the phone stuck in a boot loop, I tried to
+fix it by erasing every partition. Reflashing the stock firmware brought
+Android back, but my IMEI was gone and I had no signal.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6e52e47b-3005-4d03-8bb3-73a05e3b1e9c"
        width="450">
 </p>
 
-This is not a generic Android rooting guide. Everything here is specific to
-the RMX3710 hardware, its MediaTek MT6769 SoC, and the firmware constraints
-introduced across Android 13, 14, and 15 releases.
+These are my notes on the RMX3710 across Android 13, 14, and 15. I walk
+through how the phone boots, what Android Verified Boot checks, and how
+I patched `boot.img` for root. I also break down the dynamic partitions
+inside `super.img` and explain how I recovered the phone through MediaTek’s
+BootROM.
+
+**Before you flash anything**, check [what to back up](#critical-warnings)
+and read [what went wrong during my recovery](Docs/15-lessons-learned.md).
 
 ---
 
