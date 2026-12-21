@@ -1,4 +1,6 @@
-# Realme C55 (RMX3710) — Root & Firmware Analysis Guide
+# Inside the Realme C55 (RMX3710)
+
+**Rooting · Firmware internals · BootROM recovery**
 
 I rooted my Realme C55 with Magisk to get a closer look at its firmware.
 Later, when a custom ROM left the phone stuck in a boot loop, I tried to
